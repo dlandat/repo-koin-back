@@ -1,0 +1,17 @@
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\bin\Debug\net6.0\koin.persistence.deps.json
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\bin\Debug\net6.0\koin.persistence.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\bin\Debug\net6.0\koin.persistence.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\bin\Debug\net6.0\koin.application.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\bin\Debug\net6.0\koin.domain.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\bin\Debug\net6.0\koin.application.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\bin\Debug\net6.0\koin.domain.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\koin.persistence.csproj.AssemblyReference.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\koin.persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\koin.persistence.AssemblyInfoInputs.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\koin.persistence.AssemblyInfo.cs
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\koin.persistence.csproj.CoreCompileInputs.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\koin.per.891C8D1E.Up2Date
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\koin.persistence.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\refint\koin.persistence.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\koin.persistence.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.persistence\obj\Debug\net6.0\ref\koin.persistence.dll

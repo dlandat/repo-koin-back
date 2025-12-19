@@ -1,0 +1,12 @@
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\bin\Debug\net6.0\koin.domain.deps.json
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\bin\Debug\net6.0\koin.domain.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\bin\Debug\net6.0\koin.domain.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\obj\Debug\net6.0\koin.domain.csproj.AssemblyReference.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\obj\Debug\net6.0\koin.domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\obj\Debug\net6.0\koin.domain.AssemblyInfoInputs.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\obj\Debug\net6.0\koin.domain.AssemblyInfo.cs
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\obj\Debug\net6.0\koin.domain.csproj.CoreCompileInputs.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\obj\Debug\net6.0\koin.domain.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\obj\Debug\net6.0\refint\koin.domain.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\obj\Debug\net6.0\koin.domain.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.domain\obj\Debug\net6.0\ref\koin.domain.dll

@@ -1,0 +1,15 @@
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\bin\Debug\net6.0\koin.application.deps.json
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\bin\Debug\net6.0\koin.application.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\bin\Debug\net6.0\koin.application.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\bin\Debug\net6.0\koin.domain.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\bin\Debug\net6.0\koin.domain.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\koin.application.csproj.AssemblyReference.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\koin.application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\koin.application.AssemblyInfoInputs.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\koin.application.AssemblyInfo.cs
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\koin.application.csproj.CoreCompileInputs.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\koin.app.1A5D1FD1.Up2Date
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\koin.application.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\refint\koin.application.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\koin.application.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.application\obj\Debug\net6.0\ref\koin.application.dll

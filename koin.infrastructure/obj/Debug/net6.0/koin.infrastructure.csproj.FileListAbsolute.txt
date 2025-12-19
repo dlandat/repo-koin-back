@@ -1,0 +1,17 @@
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\bin\Debug\net6.0\koin.infrastructure.deps.json
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\bin\Debug\net6.0\koin.infrastructure.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\bin\Debug\net6.0\koin.infrastructure.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\bin\Debug\net6.0\koin.application.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\bin\Debug\net6.0\koin.domain.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\bin\Debug\net6.0\koin.application.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\bin\Debug\net6.0\koin.domain.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\koin.infrastructure.csproj.AssemblyReference.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\koin.infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\koin.infrastructure.AssemblyInfoInputs.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\koin.infrastructure.AssemblyInfo.cs
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\koin.infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\koin.inf.E1CD081A.Up2Date
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\koin.infrastructure.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\refint\koin.infrastructure.dll
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\koin.infrastructure.pdb
+C:\Users\jflores\Documents\Expertia\Repositories\Pasarela\Back\repo-koin-back\koin.infrastructure\obj\Debug\net6.0\ref\koin.infrastructure.dll

@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+
+	<ItemGroup>
+		<PackageReference Include="AutoMapper" Version="12.0.1" />
+		<PackageReference Include="expertia.lib.core.domain" Version="1.0.2.7" />
+		<PackageReference Include="expertia.lib.data.nosql.mongodb" Version="2.1.2" />
+		<PackageReference Include="expertia.lib.data.sql.oracle.dapper" Version="1.1.0.1" />
+		<PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="11.1.0" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+	  <Folder Include="Features\Command\" />
+	  <Folder Include="Features\Queries\" />
+	</ItemGroup>
+
+
+	<ItemGroup>
+	  <ProjectReference Include="..\koin.domain\koin.domain.csproj" />
+	</ItemGroup>
+
+</Project>
